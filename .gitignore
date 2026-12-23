@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Diawali "/" agar paket nnproject/data tidak ikut terabaikan.
+/data/
+/runs/
+*.pth
