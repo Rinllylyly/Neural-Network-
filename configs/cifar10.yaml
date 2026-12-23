@@ -1,0 +1,13 @@
+dataset: cifar10
+data_dir: data
+hidden_sizes: [1024, 512, 256]
+activation: gelu
+dropout: 0.3
+batch_norm: true
+batch_size: 128
+lr: 0.001
+epochs: 30
+optimizer: adam
+scheduler: cosine
+patience: 8
+out_dir: runs/cifar10
