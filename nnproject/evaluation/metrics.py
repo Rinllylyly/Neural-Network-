@@ -26,7 +26,7 @@ def compute_metrics(
         result[f"recall_{average}"] = float(recall)
         result[f"f1_{average}"] = float(f1)
     precision, recall, f1, support = precision_recall_fscore_support(
-        y_true, y_pred, labels=labels, zero_division=0
+        y_true, y_pred, labels=labels, average=None, zero_division=0
     )
     result["per_class"] = {
         name: {
